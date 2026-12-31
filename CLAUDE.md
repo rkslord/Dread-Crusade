@@ -3,6 +3,8 @@ Grimdark Vampire Survivors-like. Phaser 3.90 (not 4) + TypeScript + Vite, static
 
 **Rule:** after every task, feature or architectural change, update this file, or the `docs/` file that covers it. Keep entries concise.
 
+**Privacy:** this repo is shared. Never record details about anyone's machine, network, devices, software or identity in files or commit messages.
+
 Commands: `npm run dev` · `npm test` · `npm run build` · `npm run sprites`
 
 ## 1. Architecture & Folder Map
@@ -32,7 +34,7 @@ Commands: `npm run dev` · `npm test` · `npm run build` · `npm run sprites`
 ## 3. Current Status & Next Steps
 **Works:** solo loop (tested in browser); co-op over real PeerJS, desktop host + phone join on LAN; tests and build pass.
 **Troubleshooting:** VPN or security software can block the direct link; the join error shows an `[ice ...]` summary.
-**Unverified:** play across the internet (PeerJS default TURN returned no relay address, so strict NATs may fail), a long co-op session, 60 FPS with 500+ (`?stress=550`), Pages deploy (no GitHub remote yet), balance, snapshot bandwidth.
+**Unverified:** play across the internet (PeerJS default TURN returned no relay address, so strict NATs may fail), a long co-op session, 60 FPS with 500+ (`?stress=550`), Pages deploy, balance, snapshot bandwidth.
 
 **Next**
 1. Test over the internet, add a TURN server in `peer.ts` if it fails (needs an account).
